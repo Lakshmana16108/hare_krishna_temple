@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --color-temple-bg: #FFFEFA;
+  --color-temple-cream: #FAF5EC;
+  --color-temple-saffron: #D97706;
+  --color-temple-saffron-dark: #B45309;
+  --color-temple-gold: #C99A45;
+  --color-temple-brown: #30251D;
+  --color-temple-grey: #77716A;
+  --color-temple-border: #EDE5D6;
+  --font-sans: "DM Sans", "Noto Sans Tamil", system-ui, -apple-system, sans-serif;
+  --font-tamil: "Noto Sans Tamil", "DM Sans", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: #FFFEFA;
+    color: #30251D;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  html[lang="ta"] body {
+    font-family: var(--font-tamil);
+    line-height: 1.8;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #FFFEFA;
+    color: #30251D;
+    overflow-x: hidden;
+  }
+}
+
+.devotional-card {
+  background-color: #FFFFFF;
+  border: 1px solid #EDE5D6;
+  border-radius: 1rem;
+  box-shadow: 0 4px 20px -4px rgba(48, 37, 29, 0.05);
+}
+
+.tamil-prose p {
+  line-height: 1.85;
+}
